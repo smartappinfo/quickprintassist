@@ -12,31 +12,7 @@ const Footer = () => {
 
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8 lg:gap-10 relative z-10">
 
-        {/* Brand Section */}
-        {/* <div className="bg-white/10 backdrop-blur-lg p-6 rounded-2xl shadow-2xl hover:scale-105 transition duration-500">
-          <div className="mb-4 flex items-center gap-2">
-            <img
-              src="/spglogo.png"
-              alt="smartPrintGuide Logo"
-              className="h-16 w-auto sm:h-20 md:h-24 object-contain drop-shadow-md"
-              style={{ maxWidth: '180px' }}
-            />
-            
-          </div>
-          <p className="text-blue-100 text-sm mb-4">
-            smartPrintGuide is your trusted destination for printers,
-            ink, toner, and expert printing guides. We focus on quality
-            recommendations, secure shopping, and reliable support.
-          </p>
-
-          <div className="flex space-x-4 mt-4">
-            <a href={process.env.NEXT_PUBLIC_API_URL} target="_blank" rel="noopener noreferrer" className="bg-white/20 p-2 rounded-full hover:bg-white hover:text-blue-700 transition duration-300 shadow-md"><FaFacebookF /></a>
-            <a href={process.env.NEXT_PUBLIC_API_URL} target="_blank" rel="noopener noreferrer" className="bg-white/20 p-2 rounded-full hover:bg-white hover:text-blue-700 transition duration-300 shadow-md"><FaTwitter /></a>
-            <a href={process.env.NEXT_PUBLIC_API_URL} target="_blank" rel="noopener noreferrer" className="bg-white/20 p-2 rounded-full hover:bg-white hover:text-blue-700 transition duration-300 shadow-md"><FaInstagram /></a>
-            <a href={process.env.NEXT_PUBLIC_API_URL} target="_blank" rel="noopener noreferrer" className="bg-white/20 p-2 rounded-full hover:bg-white hover:text-blue-700 transition duration-300 shadow-md"><FaLinkedinIn /></a>
-          </div>
-        </div> */}
-
+       
         {/* Quick Links */}
             <div className="bg-white/10 backdrop-blur-lg p-6 rounded-2xl shadow-2xl hover:scale-105 transition duration-500">
           <h3 className="font-semibold text-lg mb-4 border-b border-blue-400 pb-2">
@@ -97,15 +73,15 @@ const Footer = () => {
               Email:
               <br />
               <a
-                href="mailto:support@smartprintguide.com"
+                href="mailto:support@quickprintassists.com"
                 className="hover:text-white transition"
               >
-                support@smartprintguide.com
+                support@quickprintassists.com
               </a>
             </li>
             <li>
-              7181 Beacon Dr 15 <br />
-              Reno, NV 89506 <br />
+              20503 Kohle Springs Ln <br />
+              Cypress, TX 77433 <br />
               United States
             </li>
             <li>Support: Monday–Friday, 9am–6pm ET</li>
@@ -117,20 +93,20 @@ const Footer = () => {
 
       {/* Bottom with Logo and Company Info */}
       <div className="mt-16 border-t border-blue-500 pt-8 text-center text-blue-200 text-sm relative z-10 flex flex-col items-center gap-2">
-        <img src="/spglogo.png" alt="smartPrintGuide Logo" width="130" height="48" className="h-12 w-auto mb-2 bg-white  border-blue-500 rounded-full" style={{ maxWidth: '130px' }} />
-        <div className="font-bold text-blue-100">smartPrintGuide</div>
+        <img src="/quickprintassistslogo.png" alt="Quick Print Assists Logo" width="130" height="48" className="h-12 w-auto mb-2 bg-white  border-blue-500 rounded-full" style={{ maxWidth: '130px' }} />
+        <div className="font-bold text-blue-100">Quick Print Assists</div>
         <div className="text-blue-100 mb-4">All rights reserved.</div>
         {/* Legal/Disclaimer Content */}
         <div className="w-full max-w-5xl mx-auto px-4 text-xs text-blue-100 text-center leading-relaxed">
 
           <div className="mb-2">
-            <span className="font-semibold text-blue-200">Disclaimer:</span> smartPrintGuide is an independent retailer based in Safety Harbor, Florida and is not affiliated with, endorsed by, or sponsored by HP Inc., Canon Inc., Epson America Inc., Brother Industries Ltd., Fujitsu Limited, TP-Link Technologies Co., ASUSTeK Computer Inc., DJI Technology Co., or any other manufacturer. All product images, logos, and trademarks are the property of their respective owners. Product images are used for informational purposes only under fair use guidelines.
+            <span className="font-semibold text-blue-200">Disclaimer:</span> Quick Print Assists is an independent retailer and is not affiliated with, endorsed by, or sponsored by HP Inc., Canon Inc., Epson America Inc., Brother Industries Ltd., Fujitsu Limited, TP-Link Technologies Co., ASUSTeK Computer Inc., DJI Technology Co., or any other manufacturer. All product images, logos, and trademarks are the property of their respective owners. Product images are used for informational purposes only under fair use guidelines.
           </div>
           <div className="mb-2">
             HP, LaserJet, ScanJet, OfficeJet, and related trademarks are registered trademarks of HP Inc. Canon, PIXMA, and imageCLASS are trademarks of Canon Inc. Epson and EcoTank are trademarks of Seiko Epson Corporation. Brother is a trademark of Brother Industries Ltd. TP-Link and Archer are trademarks of TP-Link Technologies Co. ASUS and ROG are trademarks of ASUSTeK Computer Inc. DJI, Mavic, Mini, Air, and Avata are trademarks of DJI Technology Co. All other trademarks are the property of their respective owners.
           </div>
           <div className="mb-2">
-            All product information, specifications, pricing, and availability are subject to change without notice. We make every effort to ensure accuracy but cannot guarantee that all information is complete or error-free. Manufacturer warranties apply per brand terms. Please verify product details with the manufacturer before making a purchase decision. For questions, contact us at <a href="mailto:support@smartprintguide.com" className="underline text-blue-200 hover:text-white">support@smartprintguide.com</a>.
+            All product information, specifications, pricing, and availability are subject to change without notice. We make every effort to ensure accuracy but cannot guarantee that all information is complete or error-free. Manufacturer warranties apply per brand terms. Please verify product details with the manufacturer before making a purchase decision. For questions, contact us at <a href="mailto:support@quickprintassists.com" className="underline text-blue-200 hover:text-white">support@quickprintassists.com</a>.
           </div>
         </div>
       </div>

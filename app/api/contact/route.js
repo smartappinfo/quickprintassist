@@ -49,11 +49,11 @@ export async function POST(request) {
     }
 
     await sendEmail({
-      to: process.env.CONTACT_RECEIVER_EMAIL || 'support@smarteprinting.com',
+      to: process.env.CONTACT_RECEIVER_EMAIL || 'support@quickprintassists.com',
       subject,
       html,
       text,
-      from: `"${fromName}" <${process.env.EMAIL_FROM || 'no-reply@smarteprinting.com'}>`,
+      from: `"${fromName}" <${process.env.EMAIL_FROM || 'no-reply@quickprintassists.com'}>`,
       replyTo: replyToEmail,
     });
 

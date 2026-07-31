@@ -56,8 +56,8 @@ const AdminSidebar = ({ isOpen, setIsOpen }) => {
                 <div className="h-16 flex items-center gap-2 px-6 border-b border-slate-100 shrink-0">
                     <div className="flex-1 flex items-center justify-start">
                         <img 
-                            src="/spglogo.png" 
-                            alt="SmartPrintGuide" 
+                            src="/quickprintassistslogo.png" 
+                            alt="Quick Print Assists" 
                             width="180"
                             height="66"
                             className="h-12 w-auto object-contain max-w-[180px]"

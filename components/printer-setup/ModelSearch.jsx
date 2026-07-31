@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, useEffect } from 'react';
+import Header from './Header';
 import BrandFooter from './BrandFooter';
 import ModelPage from './ModelPage';
 
@@ -38,6 +39,9 @@ const ModelSearch = ({
 
     return (
         <div className="w-full bg-white flex flex-col font-sans">
+            {/* Brand Header */}
+            <Header showLogo={true} brand={brand} />
+
             {/* Modal Component */}
             <ModelPage isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
 

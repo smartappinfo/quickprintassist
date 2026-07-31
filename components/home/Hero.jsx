@@ -20,7 +20,7 @@ const Hero = () => {
           <div className="flex-1 text-center md:text-left" style={{minHeight: '280px'}}>
 
             <h1 className="text-4xl sm:text-5xl md:text-5xl font-extrabold text-blue-800 leading-tight drop-shadow-lg">
-              Your Trusted <span className="text-blue-600">Smart Print Guide</span>
+              Your Trusted <span className="text-blue-600">Quick Print Assists</span>
             </h1>
 
 
@@ -53,7 +53,7 @@ const Hero = () => {
 
               <img
                 src={heroImage}
-                alt="Printers smartPrintGuide"
+                alt="Printers Quick Print Assists"
                 className="w-full max-w-md object-contain"
                 fetchPriority="high"
                 width={588}

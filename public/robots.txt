@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /api
 
-Sitemap: https://smartprintguide.com/sitemap.xml
+Sitemap: https://quickprintassists.com/sitemap.xml

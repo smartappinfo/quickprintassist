@@ -5,7 +5,7 @@ const AboutContent = () => (
   <section className="w-full bg-gradient-to-b from-blue-50 to-white py-0">
     {/* Hero Section */}
     <div className="w-full bg-blue-900 py-12 px-4 sm:px-8 flex flex-col items-center text-center">
-      <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4 drop-shadow-lg">About Smart Print Guide</h1>
+      <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4 drop-shadow-lg">About Quick Print Assists</h1>
       <p className="text-lg sm:text-xl text-white max-w-2xl mb-8">Your independent online destination for printers, multifunction devices, and printing solutions across the United States.</p>
       <img
         src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80"
@@ -21,10 +21,10 @@ const AboutContent = () => (
         <div className="flex-1">
           <h2 className="text-2xl font-bold text-blue-500 mb-3">Company Overview</h2>
           <p className="text-black mb-2">
-            Smart Print Guide is an independent online retail platform specializing in printers, multifunction devices, and related printing technology solutions for customers throughout the United States.
+            Quick Print Assists is an independent online retail platform specializing in printers, multifunction devices, and related printing technology solutions for customers throughout the United States.
           </p>
           <p className="text-black mb-2">
-            Our e-commerce platform, <a href="https://www.smartprintguide.com" className="text-blue-600 underline">www.smartprintguide.com</a>, is designed to provide structured product information, clearly defined purchasing policies, and secure transaction processes. We operate exclusively online and serve individuals, remote professionals, and small business customers nationwide.
+            Our e-commerce platform, <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a>, is designed to provide structured product information, clearly defined purchasing policies, and secure transaction processes. We operate exclusively online and serve individuals, remote professionals, and small business customers nationwide.
           </p>
         </div>
         <div className="flex-1 flex justify-center">
@@ -40,7 +40,7 @@ const AboutContent = () => (
       <section className="bg-blue-50 rounded-xl shadow p-8">
         <h2 className="text-2xl font-bold text-blue-500 mb-3">Our Purpose & Mission</h2>
         <p className="text-black mb-2">
-          The primary objective of Smart Print Guide is to simplify the process of selecting and purchasing printing equipment.
+          The primary objective of Quick Print Assists is to simplify the process of selecting and purchasing printing equipment.
         </p>
         <ul className="list-disc list-inside text-black mb-2 pl-4">
           <li className="font-bold text-blue-500">Provide transparent and organized product specifications</li>
@@ -111,7 +111,7 @@ const AboutContent = () => (
       <section className="bg-blue-50 rounded-xl shadow p-8">
         <h2 className="text-2xl font-bold text-blue-500 mb-3">Independent Retailer Disclosure</h2>
         <p className="text-black mb-2">
-          Smart Print Guide operates as an independent online retailer.<br/>
+          Quick Print Assists operates as an independent online retailer.<br/>
           We are not affiliated with, endorsed by, sponsored by, or authorized by any printer manufacturer unless explicitly stated.<br/>
           All brand names, logos, product names, and trademarks displayed on this Website remain the property of their respective owners and are used solely for identification and compatibility purposes.<br/>
           The use of brand references does not imply manufacturer partnership or official authorization.
@@ -150,7 +150,7 @@ const AboutContent = () => (
         </ul>
         <p className="text-black">
           To contact us:<br/>
-          <a href="mailto:support@smartprintguide.com" className="text-blue-600 underline">support@smartprintguide.com</a><br/>
+          <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br/>
           We aim to respond within one business day.
         </p>
       </section>
@@ -174,12 +174,12 @@ const AboutContent = () => (
       <section className="bg-blue-50 rounded-xl shadow p-8">
         <h2 className="text-2xl font-bold text-blue-500 mb-3">Contact Information</h2>
         <p className="text-black">
-          <span className="font-bold text-blue-500">Smart Print Guide</span><br/>
-          7181 Beacon Dr 15<br/>
-          Reno, NV 89506<br/>
+          <span className="font-bold text-blue-500">Quick Print Assists</span><br/>
+          20503 Kohle Springs Ln<br/>
+          Cypress, TX 77433<br/>
           United States<br/>
-          Email: <a href="mailto:support@smartprintguide.com" className="text-blue-600 underline">support@smartprintguide.com</a><br/>
-          Website: <a href="https://www.smartprintguide.com" className="text-blue-600 underline">www.smartprintguide.com</a>
+          Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br/>
+          Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a>
         </p>
       </section>
     </div>

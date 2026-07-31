@@ -7,7 +7,7 @@ const faqs = [
     questions: [
       {
         q: "How do I place an order?",
-        a: `Orders may be placed directly through our secure checkout system on www.smartprintguide.com. After adding items to your cart, proceed to checkout and complete payment using one of our accepted payment methods.\nYou will receive an order confirmation email once your purchase is successfully processed.`
+        a: `Orders may be placed directly through our secure checkout system on www.quickprintassists.com. After adding items to your cart, proceed to checkout and complete payment using one of our accepted payment methods.\nYou will receive an order confirmation email once your purchase is successfully processed.`
       },
       {
         q: "When will my order be processed?",
@@ -47,7 +47,7 @@ const faqs = [
       },
       {
         q: "How do I request a return?",
-        a: `To initiate a return:\nEmail support@smartprintguide.com\nInclude your order number\nProvide reason for return\nAttach photos if applicable\nIf approved, you will receive return authorization instructions.\nReturns sent without authorization may be refused.`
+        a: `To initiate a return:\nEmail support@quickprintassists.com\nInclude your order number\nProvide reason for return\nAttach photos if applicable\nIf approved, you will receive return authorization instructions.\nReturns sent without authorization may be refused.`
       },
       {
         q: "When will I receive my refund?",
@@ -61,11 +61,11 @@ const faqs = [
     questions: [
       {
         q: "How do I confirm printer compatibility?",
-        a: `Customers are responsible for verifying product compatibility prior to purchase.\nWe recommend:\n• Checking your exact printer model number\n• Reviewing cartridge or toner codes\n• Contacting support for clarification before ordering\nSmart Print Guide is not responsible for compatibility errors caused by incorrect model selection.`
+        a: `Customers are responsible for verifying product compatibility prior to purchase.\nWe recommend:\n• Checking your exact printer model number\n• Reviewing cartridge or toner codes\n• Contacting support for clarification before ordering\nQuick Print Assists is not responsible for compatibility errors caused by incorrect model selection.`
       },
       {
         q: "Do products include manufacturer warranties?",
-        a: `Some products may be covered by manufacturer warranties.\nWarranty terms are determined by the manufacturer and vary by product.\nSmart Print Guide does not provide independent warranties beyond what is offered by the manufacturer unless explicitly stated.`
+        a: `Some products may be covered by manufacturer warranties.\nWarranty terms are determined by the manufacturer and vary by product.\nQuick Print Assists does not provide independent warranties beyond what is offered by the manufacturer unless explicitly stated.`
       }
     ]
   },
@@ -75,7 +75,7 @@ const faqs = [
     questions: [
       {
         q: "How can I contact customer support?",
-        a: `You may contact us through:\nLive Chat (available on our website during support hours)\nEmail: support@smartprintguide.com\nOur standard response timeframe is within one business day.`
+        a: `You may contact us through:\nLive Chat (available on our website during support hours)\nEmail: support@quickprintassists.com\nOur standard response timeframe is within one business day.`
       }
     ]
   },
@@ -89,7 +89,7 @@ const faqs = [
       },
       {
         q: "Do you sell my personal information?",
-        a: `No. Smart Print Guide does not sell personal information.\nFor full details, please review our Privacy Policy and Do Not Sell page.`
+        a: `No. Quick Print Assists does not sell personal information.\nFor full details, please review our Privacy Policy and Do Not Sell page.`
       }
     ]
   },
@@ -108,22 +108,22 @@ const faqs = [
 export default function HelpCenter() {
   return (
     <div className="max-w-4xl mx-auto px-4 py-12">
-      <h1 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4 text-center">Smart Print Guide Help Center</h1>
+      <h1 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4 text-center">Quick Print Assists Help Center</h1>
       <p className="text-base text-black mb-8 text-center">
-        Welcome to the Smart Print Guide Help Center.<br />
+        Welcome to the Quick Print Assists Help Center.<br />
         This page is designed to provide structured answers to common customer questions regarding product selection, order processing, shipping, returns, and general policies.<br />
         If you require further assistance, our Live Chat and Email Support channels are available.
       </p>
       <div className="bg-white rounded-xl shadow-lg p-6 mb-8">
         <h2 className="text-xl font-bold text-blue-800 mb-2">Business Information</h2>
         <p className="text-black">
-          Smart Print Guide<br />
-          7181 Beacon Dr 15<br />
-          Reno, NV 89506<br />
+          Quick Print Assists<br />
+          20503 Kohle Springs Ln<br />
+          Cypress, TX 77433<br />
           United States<br />
-          Email: <a href="mailto:support@smartprintguide.com" className="text-blue-600 underline">support@smartprintguide.com</a><br />
-          Website: <a href="https://www.smartprintguide.com" className="text-blue-600 underline">www.smartprintguide.com</a><br />
-          <span className="text-xs text-gray-500">Smart Print Guide operates exclusively as an online retail platform.</span>
+          Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
+          Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a><br />
+          <span className="text-xs text-gray-500">Quick Print Assists operates exclusively as an online retail platform.</span>
         </p>
       </div>
       {faqs.map((section, idx) => (
@@ -145,13 +145,13 @@ export default function HelpCenter() {
         <h2 className="text-lg font-bold text-blue-700 mb-2">Still Need Help?</h2>
         <p className="text-black mb-1">If your question is not answered here, please contact:</p>
         <ul className="list-disc list-inside text-black mb-2 pl-4">
-          <li>Email: <a href="mailto:support@smartprintguide.com" className="text-blue-600 underline">support@smartprintguide.com</a></li>
+          <li>Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a></li>
           <li>Live Chat: Use the chat feature on our website</li>
         </ul>
         <p className="text-xs text-gray-500">We are committed to providing structured and professional assistance.</p>
       </div>
       <div className="text-xs text-gray-400 mt-8 text-center">
-        <b>Independent Retailer Disclosure:</b> Smart Print Guide operates as an independent online retailer. We are not affiliated with, endorsed by, or authorized by any printer manufacturer unless explicitly stated. All brand names and trademarks remain the property of their respective owners.
+        <b>Independent Retailer Disclosure:</b> Quick Print Assists operates as an independent online retailer. We are not affiliated with, endorsed by, or authorized by any printer manufacturer unless explicitly stated. All brand names and trademarks remain the property of their respective owners.
       </div>
     </div>
   );

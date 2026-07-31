@@ -3,18 +3,18 @@ import React from "react";
 const GuidesResources = () => (
   <div className="max-w-4xl mx-auto px-4 py-10 space-y-8 bg-white rounded-3xl shadow-lg">
     <h1 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">GUIDES & RESOURCES</h1>
-    <h2 className="text-xl font-bold text-blue-800 mb-2">Smart Print Guide Knowledge Center</h2>
+    <h2 className="text-xl font-bold text-blue-800 mb-2">Quick Print Assists Knowledge Center</h2>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Overview</h3>
-      <p className="text-black">The Smart Print Guide Knowledge Center provides structured educational resources designed to assist customers with printer selection, device maintenance, cost management, and operational best practices.<br />These materials are intended for general informational purposes only and are designed to support informed purchasing and usage decisions.<br />Smart Print Guide does not provide professional technical services. Customers are encouraged to consult manufacturer documentation for device-specific instructions.</p>
+      <p className="text-black">The Quick Print Assists Knowledge Center provides structured educational resources designed to assist customers with printer selection, device maintenance, cost management, and operational best practices.<br />These materials are intended for general informational purposes only and are designed to support informed purchasing and usage decisions.<br />Quick Print Assists does not provide professional technical services. Customers are encouraged to consult manufacturer documentation for device-specific instructions.</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Business Information</h3>
       <p className="text-black">
-        Smart Print Guide<br />7181 Beacon Dr 15<br />Reno, NV 89506<br />United States<br />
-        Email: <a href="mailto:support@smartprintguide.com" className="text-blue-600 underline">support@smartprintguide.com</a><br />
-        Website: <a href="https://www.smartprintguide.com" className="text-blue-600 underline">www.smartprintguide.com</a><br />
-        <span className="text-xs text-gray-500 block mt-2">Smart Print Guide operates exclusively as an independent online retailer.</span>
+        Quick Print Assists<br />20503 Kohle Springs Ln<br />Cypress, TX 77433<br />United States<br />
+        Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
+        Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a><br />
+        <span className="text-xs text-gray-500 block mt-2">Quick Print Assists operates exclusively as an independent online retailer.</span>
       </p>
     </section>
     <section className="space-y-2">
@@ -74,7 +74,7 @@ const GuidesResources = () => (
         <li>Verifying toner compatibility</li>
         <li>Avoiding common purchasing errors</li>
       </ul>
-      <p className="text-black">Customers are responsible for confirming compatibility prior to completing a purchase.<br />Smart Print Guide is not liable for compatibility errors resulting from incorrect model identification.</p>
+      <p className="text-black">Customers are responsible for confirming compatibility prior to completing a purchase.<br />Quick Print Assists is not liable for compatibility errors resulting from incorrect model identification.</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">7. Compliance & Consumer Transparency Resources</h3>
@@ -97,25 +97,25 @@ const GuidesResources = () => (
         <li>Return procedures</li>
       </ul>
       <p className="text-black">You may contact:<br />
-        <span className="font-bold">📧 support@smartprintguide.com</span><br />
+        <span className="font-bold">📧 support@quickprintassists.com</span><br />
         <span className="font-bold">💬 Live Chat available on our Website</span><br />
         We typically respond within one business day.
       </p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Informational Disclaimer</h3>
-      <p className="text-black">The materials provided in this Guides & Resources section are for general informational purposes only.<br />Smart Print Guide makes no guarantees regarding the applicability of general guidance to specific printer models or user environments.<br />Customers should refer to manufacturer documentation for official technical specifications and instructions.</p>
+      <p className="text-black">The materials provided in this Guides & Resources section are for general informational purposes only.<br />Quick Print Assists makes no guarantees regarding the applicability of general guidance to specific printer models or user environments.<br />Customers should refer to manufacturer documentation for official technical specifications and instructions.</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Independent Retailer Disclosure</h3>
-      <p className="text-black">Smart Print Guide operates as an independent online retailer and is not affiliated with, endorsed by, or authorized by any printer manufacturer unless explicitly stated.<br />All brand names and trademarks are the property of their respective owners and are used solely for identification and compatibility purposes.</p>
+      <p className="text-black">Quick Print Assists operates as an independent online retailer and is not affiliated with, endorsed by, or authorized by any printer manufacturer unless explicitly stated.<br />All brand names and trademarks are the property of their respective owners and are used solely for identification and compatibility purposes.</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Contact Information</h3>
       <p className="text-black">
-        Smart Print Guide<br />7181 Beacon Dr 15<br />Reno, NV 89506<br />United States<br />
-        Email: <a href="mailto:support@smartprintguide.com" className="text-blue-600 underline">support@smartprintguide.com</a><br />
-        Website: <a href="https://www.smartprintguide.com" className="text-blue-600 underline">www.smartprintguide.com</a>
+        Quick Print Assists<br />20503 Kohle Springs Ln<br />Cypress, TX 77433<br />United States<br />
+        Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
+        Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a>
       </p>
     </section>
   </div>

@@ -60,11 +60,11 @@ const CustomerService = () => {
       {/* Header Section */}
       <div className="text-center space-y-4 mb-8">
         <h1 className="text-3xl md:text-4xl font-bold text-blue-900 drop-shadow-lg flex items-center justify-center gap-2">
-          <span role="img" aria-label="phone">📞</span> CONTACT SMART PRINT GUIDE
+          <span role="img" aria-label="phone">📞</span> CONTACT QUICK PRINT ASSISTS
         </h1>
         <p className="text-black text-base sm:text-lg max-w-3xl mx-auto bg-blue-50 rounded-xl p-4 shadow-lg">
           <b>Contact Overview</b><br/>
-          Smart Print Guide is committed to providing structured and responsive customer assistance for product inquiries, order-related questions, compatibility clarification, and general policy support.<br/>
+          Quick Print Assists is committed to providing structured and responsive customer assistance for product inquiries, order-related questions, compatibility clarification, and general policy support.<br/>
           We operate exclusively as an online retail platform and offer multiple communication channels to ensure timely assistance.
         </p>
       </div>
@@ -205,17 +205,17 @@ const CustomerService = () => {
         <div className="bg-blue-50 rounded-3xl shadow border border-blue-100 p-8 space-y-4">
           <h2 className="text-lg font-bold text-blue-900 uppercase tracking-tight mb-2">Security Notice</h2>
           <ul className="list-disc pl-5 text-black">
-            <li>Smart Print Guide will never request full credit card numbers, online banking credentials, or account passwords.</li>
-            <li>If you receive suspicious communication claiming to represent Smart Print Guide, please contact us directly.</li>
+            <li>Quick Print Assists will never request full credit card numbers, online banking credentials, or account passwords.</li>
+            <li>If you receive suspicious communication claiming to represent Quick Print Assists, please contact us directly.</li>
           </ul>
         </div>
         <div className="bg-blue-50 rounded-3xl shadow border border-blue-100 p-8 space-y-4">
           <h2 className="text-lg font-bold text-blue-900 uppercase tracking-tight mb-2">Independent Retailer Disclosure</h2>
-          <p className="text-black">Smart Print Guide operates as an independent online retailer and is not affiliated with, endorsed by, or authorized by any printer manufacturer unless explicitly stated. Brand references are used solely for identification and compatibility purposes.</p>
+          <p className="text-black">Quick Print Assists operates as an independent online retailer and is not affiliated with, endorsed by, or authorized by any printer manufacturer unless explicitly stated. Brand references are used solely for identification and compatibility purposes.</p>
         </div>
         <div className="bg-blue-50 rounded-3xl shadow border border-blue-100 p-8 space-y-4">
           <h2 className="text-lg font-bold text-blue-900 uppercase tracking-tight mb-2">Mailing Address for Correspondence</h2>
-          <p className="text-black">Smart Print Guide<br />7181 Beacon Dr 15<br />Reno, NV 89506<br />United States</p>
+          <p className="text-black">Quick Print Assists<br />20503 Kohle Springs Ln<br />Cypress, TX 77433<br />United States</p>
         </div>
         {/* Website */}
         <div className="bg-white/80 rounded-3xl shadow-2xl border border-blue-200 p-8 space-y-4 backdrop-blur-md transition-all hover:scale-[1.02]">
@@ -223,7 +223,7 @@ const CustomerService = () => {
             🌐 Website
           </h2>
           <p className="text-blue-900 font-medium">
-            <span className="text-blue-600 underline font-bold">www.smartprintguide.com</span><br />Browse our selection of printers, ink, toner, and printing essentials anytime.
+            <span className="text-blue-600 underline font-bold">www.quickprintassists.com</span><br />Browse our selection of printers, ink, toner, and printing essentials anytime.
           </p>
         </div>
         {/* How We Can Help */}

@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from 'react';
-import { useLocation } from 'react-router-dom';
+import { usePathname } from 'next/navigation';
 
 const brandLogos = {
   HP: '/hp-bg.png',
@@ -30,20 +30,27 @@ const brandNavItems = {
   ],
 };
 
-const Header = ({ showLogo = true }) => {
+const Header = ({ showLogo = true, brand = null }) => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const location = useLocation();
-  const brandMatch = location.pathname.match(/(?:complete-setup|model-search|installation-failed)\/(\w+)/i);
-  const brand = brandMatch ? brandMatch[1] : null;
-  const normalizedBrand = brand?.toLowerCase() === 'hp'
+  const pathname = usePathname();
+  
+  // If brand is provided as prop, use it; otherwise extract from pathname
+  let normalizedBrand = brand;
+  if (!normalizedBrand) {
+    const brandMatch = pathname.match(/model-search\/(\w+)/i);
+    normalizedBrand = brandMatch ? brandMatch[1] : null;
+  }
+  
+  normalizedBrand = normalizedBrand?.toLowerCase() === 'hp'
     ? 'HP'
-    : brand?.toLowerCase() === 'epson'
+    : normalizedBrand?.toLowerCase() === 'epson'
       ? 'EPSON'
-      : brand?.toLowerCase() === 'brother'
+      : normalizedBrand?.toLowerCase() === 'brother'
         ? 'Brother'
-        : brand?.toLowerCase() === 'canon'
+        : normalizedBrand?.toLowerCase() === 'canon'
           ? 'Canon'
           : 'HP';
+  
   const logoSrc = brandLogos[normalizedBrand] || '/hp-logo.svg';
   const items = brandNavItems[normalizedBrand] || brandNavItems.HP;
 

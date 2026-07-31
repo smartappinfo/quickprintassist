@@ -15,7 +15,7 @@ const CommonCategoryBar = () => (
       <div className="text-center mb-8">
         <h2 className="text-2xl md:text-3xl font-extrabold text-blue-800">Browse Categories</h2>
         <p className="text-blue-700 mt-2 max-w-2xl mx-auto">
-          Explore printer types and supplies curated for your needs at Smart Print Guide.
+          Explore printer types and supplies curated for your needs at Quick Print Assists.
         </p>
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 bg-white/80 backdrop-blur-xl rounded-3xl shadow-2xl border border-blue-100 p-4 sm:p-8 md:p-10 transition-all duration-500 hover:shadow-blue-200/60 hover:-translate-y-1">

@@ -6,25 +6,25 @@ const DoNotSellOrShare = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">DO NOT SELL OR SHARE MY PERSONAL INFORMATION</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This page explains your rights under the California Consumer Privacy Act (CCPA), as amended by the California Privacy Rights Act (CPRA), and how to exercise those rights with respect to:<br/><span className='text-blue-700'>www.smartprintguide.com</span> (“Website”)</p>
-        <p className="mt-2 text-gray-600 leading-relaxed">The Website is operated by Smart Print Guide (“Company,” “we,” “our,” or “us”).</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This page explains your rights under the California Consumer Privacy Act (CCPA), as amended by the California Privacy Rights Act (CPRA), and how to exercise those rights with respect to:<br/><span className='text-blue-700'>www.quickprintassists.com</span> (“Website”)</p>
+        <p className="mt-2 text-gray-600 leading-relaxed">The Website is operated by Quick Print Assists (“Company,” “we,” “our,” or “us”).</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
           <p className="text-gray-600 leading-relaxed">
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a><br />
-            Smart Print Guide operates exclusively as an independent online retail platform.
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
+            Quick Print Assists operates exclusively as an independent online retail platform.
           </p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">2. Our Position on Selling Personal Information</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide does not sell personal information in exchange for monetary compensation.<br/>However, under California law, certain uses of cookies, analytics tools, or advertising technologies may be considered “sharing” for cross-context behavioral advertising purposes.<br/>This page allows eligible consumers to exercise their right to opt out of such sharing.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists does not sell personal information in exchange for monetary compensation.<br/>However, under California law, certain uses of cookies, analytics tools, or advertising technologies may be considered “sharing” for cross-context behavioral advertising purposes.<br/>This page allows eligible consumers to exercise their right to opt out of such sharing.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">3. Your Rights Under California Law</h2>
@@ -36,7 +36,7 @@ const DoNotSellOrShare = () => (
             <li>Limit the use of sensitive personal information (if applicable)</li>
             <li>Receive equal service and pricing even if you exercise your rights</li>
           </ul>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide does not discriminate against customers for exercising privacy rights.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists does not discriminate against customers for exercising privacy rights.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">4. Categories of Personal Information Collected</h2>
@@ -62,7 +62,7 @@ const DoNotSellOrShare = () => (
           <h2 className="text-2xl font-semibold text-blue-700">6. How to Opt Out of Sharing</h2>
           <p className="text-gray-600 leading-relaxed">If you are a California resident and wish to opt out of the sharing of your personal information for cross-context behavioral advertising purposes, you may submit a request by:</p>
           <ul className="list-disc pl-6 text-gray-600">
-            <li>📧 Emailing: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a></li>
+            <li>📧 Emailing: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a></li>
             <li>Subject Line: “Do Not Sell or Share Request”</li>
             <li>Please include:<ul className="list-disc pl-6 text-gray-600">
               <li>Your full name</li>
@@ -103,18 +103,18 @@ const DoNotSellOrShare = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">13. Independent Retailer Disclosure</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated.<br/>All brand names and trademarks remain the property of their respective owners.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated.<br/>All brand names and trademarks remain the property of their respective owners.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">14. Contact Information</h2>
           <p className="text-gray-600 leading-relaxed">
             For privacy-related inquiries or opt-out requests:<br />
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a>
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
           </p>
         </div>
       </div>

@@ -7,19 +7,19 @@ const ShippingPolicy = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">SHIPPING POLICY</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Shipping Policy explains how Smart Print Guide (“Company,” “we,” “our,” or “us”) processes, ships, and delivers orders placed through: www.smartprintguide.com (“Website”).<br/>By placing an order, you agree to the terms described in this Policy.</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Shipping Policy explains how Quick Print Assists (“Company,” “we,” “our,” or “us”) processes, ships, and delivers orders placed through: www.quickprintassists.com (“Website”).<br/>By placing an order, you agree to the terms described in this Policy.</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
-          <p className="text-gray-600 leading-relaxed">
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+          <p className="text-gray-60 leading-relaxed">
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a><br />
-            Smart Print Guide operates exclusively as an online retail platform.
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
+            Quick Print Assists operates exclusively as an online retail platform.
           </p>
         </div>
         <div className="space-y-4">
@@ -40,7 +40,7 @@ const ShippingPolicy = () => (
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">3. Shipping Methods & Carriers</h2>
           <ul className="list-disc pl-6 text-gray-600">
-            <li>Smart Print Guide partners with established national shipping carriers.</li>
+            <li>Quick Print Assists partners with established national shipping carriers.</li>
             <li>Available shipping options may include:
               <ul className="list-disc pl-6">
                 <li>Standard Shipping</li>
@@ -68,7 +68,7 @@ const ShippingPolicy = () => (
                 <li>Supply chain interruptions</li>
               </ul>
             </li>
-            <li>Smart Print Guide is not liable for delays caused by third-party carriers.</li>
+            <li>Quick Print Assists is not liable for delays caused by third-party carriers.</li>
           </ul>
         </div>
         <div className="space-y-4">
@@ -105,7 +105,7 @@ const ShippingPolicy = () => (
               <ul className="list-disc pl-6">
                 <li>The carrier assumes responsibility for delivery</li>
                 <li>Delivery timelines are subject to carrier control</li>
-                <li>Smart Print Guide is not responsible for delays, loss, or damage occurring during transit, except where required by law.</li>
+                <li>Quick Print Assists is not responsible for delays, loss, or damage occurring during transit, except where required by law.</li>
               </ul>
             </li>
           </ul>
@@ -136,7 +136,7 @@ const ShippingPolicy = () => (
                 <li>Contact the shipping carrier directly</li>
               </ul>
             </ul>
-            <li>Smart Print Guide is not liable for lost or stolen packages after confirmed delivery.</li>
+            <li>Quick Print Assists is not liable for lost or stolen packages after confirmed delivery.</li>
             <li>We may assist in filing a carrier claim when appropriate.</li>
           </ul>
         </div>
@@ -180,7 +180,7 @@ const ShippingPolicy = () => (
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">13. Force Majeure</h2>
           <ul className="list-disc pl-6 text-gray-600">
-            <li>Smart Print Guide shall not be liable for failure or delay in shipment due to circumstances beyond our reasonable control, including but not limited to:</li>
+            <li>Quick Print Assists shall not be liable for failure or delay in shipment due to circumstances beyond our reasonable control, including but not limited to:</li>
             <ul className="list-disc pl-10 text-gray-600">
               <li>Natural disasters</li>
               <li>Government actions</li>
@@ -193,7 +193,7 @@ const ShippingPolicy = () => (
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">14. International Shipping</h2>
           <ul className="list-disc pl-6 text-gray-600">
-            <li>At this time, Smart Print Guide primarily ships within the United States unless otherwise stated at checkout.</li>
+            <li>At this time, Quick Print Assists primarily ships within the United States unless otherwise stated at checkout.</li>
             <li>International shipping availability, if offered, may be subject to additional customs duties, taxes, or import regulations, which are the responsibility of the recipient.</li>
           </ul>
         </div>
@@ -207,20 +207,20 @@ const ShippingPolicy = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">17. Independent Retailer Disclosure</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated. All trademarks remain the property of their respective owners.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated. All trademarks remain the property of their respective owners.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">18. Contact Information</h2>
-          <p className="text-gray-600 leading-relaxed">
-            For shipping-related inquiries:<br />
-            Smart Print Guide<br />
-            Shipping Department<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
-            United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a>
-          </p>
+         <p className="text-gray-600 leading-relaxed">
+  For return-related inquiries:<br />
+  Quick Print Assists<br />
+  Returns Department<br />
+  20503 Kohle Springs Ln<br />
+  Cypress, TX 77433<br />
+  United States<br />
+  Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+  Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
+</p>
         </div>
       </div>
     </div>

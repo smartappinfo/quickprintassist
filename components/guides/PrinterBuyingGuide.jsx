@@ -5,18 +5,18 @@ const PrinterBuyingGuide = () => (
     <h1 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
       PRINTER BUYING GUIDE
     </h1>
-    <h2 className="text-xl font-bold text-blue-800 mb-2">Smart Print Guide</h2>
+    <h2 className="text-xl font-bold text-blue-800 mb-2">Quick Print Assists</h2>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Overview</h3>
-      <p className="text-black">Selecting the appropriate printer requires evaluating several technical and operational factors, including print volume, cost-per-page, connectivity requirements, and long-term consumable costs.<br />This Buying Guide is provided by Smart Print Guide to help customers make informed purchasing decisions based on individual usage needs.<br />The information presented on this page is for general informational purposes only and should not be interpreted as professional technical advice.</p>
+      <p className="text-black">Selecting the appropriate printer requires evaluating several technical and operational factors, including print volume, cost-per-page, connectivity requirements, and long-term consumable costs.<br />This Buying Guide is provided by Quick Print Assists to help customers make informed purchasing decisions based on individual usage needs.<br />The information presented on this page is for general informational purposes only and should not be interpreted as professional technical advice.</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Business Information</h3>
       <p className="text-black">
-        Smart Print Guide<br />7181 Beacon Dr 15<br />Reno, NV 89506<br />United States<br />
-        Email: <a href="mailto:support@smartprintguide.com" className="text-blue-600 underline">support@smartprintguide.com</a><br />
-        Website: <a href="https://www.smartprintguide.com" className="text-blue-600 underline">www.smartprintguide.com</a><br />
-        <span className="text-xs text-gray-500 block mt-2">Smart Print Guide operates as an independent online retailer.</span>
+        Quick Print Assists<br />20503 Kohle Springs Ln<br />Cypress, TX 77433<br />United States<br />
+        Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
+        Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a><br />
+        <span className="text-xs text-gray-500 block mt-2">Quick Print Assists operates as an independent online retailer.</span>
       </p>
     </section>
     <section className="space-y-2">
@@ -91,7 +91,7 @@ const PrinterBuyingGuide = () => (
         <li>Mobile devices</li>
         <li>Wireless infrastructure</li>
       </ul>
-      <p className="text-black">Smart Print Guide recommends verifying system compatibility prior to purchase.</p>
+      <p className="text-black">Quick Print Assists recommends verifying system compatibility prior to purchase.</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">5. Print Speed & Performance</h3>
@@ -155,25 +155,25 @@ const PrinterBuyingGuide = () => (
         <li>Connectivity options</li>
       </ul>
       <p className="text-black">Contact our support team before placing an order:<br />
-        <span className="font-bold">📧 support@smartprintguide.com</span><br />
+        <span className="font-bold">📧 support@quickprintassists.com</span><br />
         <span className="font-bold">💬 Live Chat available on our website</span><br />
         We aim to respond within one business day.
       </p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Informational Disclaimer</h3>
-      <p className="text-black">This Buying Guide is provided for general informational purposes only.<br />Smart Print Guide does not guarantee that any specific printer model will meet every individual requirement. Customers are responsible for evaluating product specifications and ensuring suitability for their intended use.</p>
+      <p className="text-black">This Buying Guide is provided for general informational purposes only.<br />Quick Print Assists does not guarantee that any specific printer model will meet every individual requirement. Customers are responsible for evaluating product specifications and ensuring suitability for their intended use.</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Independent Retailer Disclosure</h3>
-      <p className="text-black">Smart Print Guide operates as an independent online retailer and is not affiliated with, endorsed by, or authorized by any printer manufacturer unless explicitly stated.<br />All brand names and trademarks remain the property of their respective owners and are used solely for identification purposes.</p>
+      <p className="text-black">Quick Print Assists operates as an independent online retailer and is not affiliated with, endorsed by, or authorized by any printer manufacturer unless explicitly stated.<br />All brand names and trademarks remain the property of their respective owners and are used solely for identification purposes.</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Need More Help?</h3>
       <p className="text-black">For additional guidance, please visit our:<br />
         <span className="font-bold">Help Center</span><br />
         <span className="font-bold">Guides & Resources page</span><br />
-        Or contact: <a href="mailto:support@smartprintguide.com" className="text-blue-600 underline">support@smartprintguide.com</a>
+        Or contact: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a>
       </p>
     </section>
   </div>

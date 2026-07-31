@@ -62,30 +62,33 @@ export default function ClientRouter() {
   const searchParams = useSearchParams();
   const router = useRouter();
 
+  // Normalize pathname to handle trailing slashes
+  const normalizedPath = pathname.endsWith('/') && pathname !== '/' ? pathname.slice(0, -1) : pathname;
+
   // Simple pattern matching for dynamic routes
-  if (pathname === '/') return renderWithShell(<HomeMain />);
-  if (pathname === '/product-category/all-in-one-printers') return renderWithShell(<AllInOne />);
-  if (pathname === '/product-category/home-printer') return renderWithShell(<HomePrinterSection />);
-  if (pathname === '/product-category/office-printer') return renderWithShell(<OfficePrinterSection />);
-  if (pathname === '/product-category/large-format-printers') return renderWithShell(<LargeFormat />);
-  if (pathname === '/product-category/inkjet-printers') return renderWithShell(<InkjetPrinters />);
-  if (pathname === '/product-category/laser-printers') return renderWithShell(<LaserPrinters />);
-  if (pathname === '/product-category/led-printers') return renderWithShell(<LedPrinters />);
-  if (pathname === '/product-category/ink-toner') return renderWithShell(<InkToner />);
-  if (pathname === '/customer-service') return renderWithShell(<CustomerMain />);
-  if (pathname === '/cart') return renderWithShell(<Cart />);
-  if (pathname === '/checkout') return renderWithShell(<Checkout />);
-  if (pathname.startsWith('/order/')) {
-    const id = pathname.split('/')[2];
+  if (normalizedPath === '' || normalizedPath === '/') return renderWithShell(<HomeMain />);
+  if (normalizedPath === '/product-category/all-in-one-printers') return renderWithShell(<AllInOne />);
+  if (normalizedPath === '/product-category/home-printer') return renderWithShell(<HomePrinterSection />);
+  if (normalizedPath === '/product-category/office-printer') return renderWithShell(<OfficePrinterSection />);
+  if (normalizedPath === '/product-category/large-format-printers') return renderWithShell(<LargeFormat />);
+  if (normalizedPath === '/product-category/inkjet-printers') return renderWithShell(<InkjetPrinters />);
+  if (normalizedPath === '/product-category/laser-printers') return renderWithShell(<LaserPrinters />);
+  if (normalizedPath === '/product-category/led-printers') return renderWithShell(<LedPrinters />);
+  if (normalizedPath === '/product-category/ink-toner') return renderWithShell(<InkToner />);
+  if (normalizedPath === '/customer-service') return renderWithShell(<CustomerMain />);
+  if (normalizedPath === '/cart') return renderWithShell(<Cart />);
+  if (normalizedPath === '/checkout') return renderWithShell(<Checkout />);
+  if (normalizedPath.startsWith('/order/')) {
+    const id = normalizedPath.split('/')[2];
     return renderWithShell(<OrderDetails id={id} />);
   }
-  if (pathname === '/profile') return renderWithShell(<ProfilePage />);
-  if (pathname === '/profile/order-history' || pathname === '/order-history') return renderWithShell(<OrderHistory />);
+  if (normalizedPath === '/profile') return renderWithShell(<ProfilePage />);
+  if (normalizedPath === '/profile/order-history' || normalizedPath === '/order-history') return renderWithShell(<OrderHistory />);
 
-  if (pathname === '/blogs') return renderWithShell(<BlogsMain />);
+  if (normalizedPath === '/blogs') return renderWithShell(<BlogsMain />);
   
-  if (pathname.startsWith('/blogs/')) {
-    const slug = pathname.split('/')[2];
+  if (normalizedPath.startsWith('/blogs/')) {
+    const slug = normalizedPath.split('/')[2];
     const blogMap = {
       'choosing-right-printer-home-office': <ChoosingPrinterGuide />,
       'printer-maintenance-guide': <PrinterMaintenanceGuide />,
@@ -97,28 +100,28 @@ export default function ClientRouter() {
     return renderWithShell(<UnderConstruction />);
   }
   
-  if (pathname === '/faq') return renderWithShell(<FAQMain />);
+  if (normalizedPath === '/faq') return renderWithShell(<FAQMain />);
 
-  if (pathname.startsWith('/product/')) {
-    const slug = pathname.split('/')[2];
+  if (normalizedPath.startsWith('/product/')) {
+    const slug = normalizedPath.split('/')[2];
     return renderWithShell(<ProductDetails productSlug={slug} />);
   }
 
-  if (pathname === '/search') {
+  if (normalizedPath === '/search') {
     const query = searchParams?.get('query') || '';
     return renderWithShell(<Search initialQuery={query} />);
   }
 
   // Admin routes (simple handling)
-  if (pathname === '/admin/login') return <AdminLogin />;
-  if (pathname === '/admin' || pathname === '/admin/dashboard') return <AdminLayout><AdminDashboard /></AdminLayout>;
-  if (pathname === '/admin/categories') return <AdminLayout><AdminCategories /></AdminLayout>;
-  if (pathname === '/admin/products') return <AdminLayout><AdminProducts /></AdminLayout>;
-  if (pathname === '/admin/customers') return <AdminLayout><AdminCustomers /></AdminLayout>;
-  if (pathname === '/admin/orders') return <AdminLayout><AdminOrders /></AdminLayout>;
-  if (pathname === '/admin/chat') return <AdminLayout><AdminChat /></AdminLayout>;
-  if (pathname === '/admin/analytics') return <AdminLayout><AdminAnalytics /></AdminLayout>;
-  if (pathname === '/admin/settings') return <AdminLayout><AdminSettings /></AdminLayout>;
+  if (normalizedPath === '/admin/login') return <AdminLogin />;
+  if (normalizedPath === '/admin' || normalizedPath === '/admin/dashboard') return <AdminLayout><AdminDashboard /></AdminLayout>;
+  if (normalizedPath === '/admin/categories') return <AdminLayout><AdminCategories /></AdminLayout>;
+  if (normalizedPath === '/admin/products') return <AdminLayout><AdminProducts /></AdminLayout>;
+  if (normalizedPath === '/admin/customers') return <AdminLayout><AdminCustomers /></AdminLayout>;
+  if (normalizedPath === '/admin/orders') return <AdminLayout><AdminOrders /></AdminLayout>;
+  if (normalizedPath === '/admin/chat') return <AdminLayout><AdminChat /></AdminLayout>;
+  if (normalizedPath === '/admin/analytics') return <AdminLayout><AdminAnalytics /></AdminLayout>;
+  if (normalizedPath === '/admin/settings') return <AdminLayout><AdminSettings /></AdminLayout>;
 
   // Static pages mapped to actual components
   const staticMap = {
@@ -140,7 +143,7 @@ export default function ClientRouter() {
     '/guides-resources': GuidesResources,
   };
 
-  if (staticMap[pathname]) return renderWithShell(React.createElement(staticMap[pathname]));
+  if (staticMap[normalizedPath]) return renderWithShell(React.createElement(staticMap[normalizedPath]));
 
   return renderWithShell(<UnderConstruction />);
 

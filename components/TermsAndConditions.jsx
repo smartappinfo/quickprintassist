@@ -7,19 +7,19 @@ const TermsAndConditions = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">TERMS & CONDITIONS</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">These Terms & Conditions (“Terms”) govern your access to and use of the website located at: www.smartprintguide.com (“Website”). The Website is operated by Smart Print Guide (“Company,” “we,” “our,” or “us”).<br/>By accessing or using this Website, placing an order, or interacting with our services, you agree to be legally bound by these Terms. If you do not agree, you must discontinue use immediately.</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">These Terms & Conditions (“Terms”) govern your access to and use of the website located at: www.quickprintassists.com (“Website”). The Website is operated by Quick Print Assists (“Company,” “we,” “our,” or “us”).<br/>By accessing or using this Website, placing an order, or interacting with our services, you agree to be legally bound by these Terms. If you do not agree, you must discontinue use immediately.</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
           <p className="text-gray-600 leading-relaxed">
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a><br />
-            Smart Print Guide operates exclusively as an independent online retail platform.
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
+            Quick Print Assists operates exclusively as an independent online retail platform.
           </p>
         </div>
         <div className="space-y-4">
@@ -51,7 +51,7 @@ const TermsAndConditions = () => (
             <li>Product details may change without notice</li>
             <li>Images are for illustrative purposes only</li>
             <li>Specifications may vary by manufacturer updates</li>
-            <li>Smart Print Guide does not guarantee that all information is error-free.</li>
+            <li>Quick Print Assists does not guarantee that all information is error-free.</li>
             <li>Customers are responsible for verifying product compatibility prior to purchase.</li>
           </ul>
         </div>
@@ -90,7 +90,7 @@ const TermsAndConditions = () => (
           <ul className="list-disc pl-6 text-gray-600">
             <li>Shipping timelines are estimates and not guarantees.</li>
             <li>Risk of loss and title transfer to the customer once the product is delivered to the shipping carrier.</li>
-            <li>Smart Print Guide is not responsible for carrier-related delays beyond our reasonable control.</li>
+            <li>Quick Print Assists is not responsible for carrier-related delays beyond our reasonable control.</li>
             <li>For full details, refer to our Shipping Policy.</li>
           </ul>
         </div>
@@ -105,11 +105,11 @@ const TermsAndConditions = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">9. Independent Retailer Disclosure</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide operates as an independent online retailer. We are not affiliated with, endorsed by, sponsored by, or authorized by any printer manufacturer unless explicitly stated. All brand names, logos, and trademarks remain the property of their respective owners and are used solely for identification and compatibility purposes.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists operates as an independent online retailer. We are not affiliated with, endorsed by, sponsored by, or authorized by any printer manufacturer unless explicitly stated. All brand names, logos, and trademarks remain the property of their respective owners and are used solely for identification and compatibility purposes.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">10. Intellectual Property</h2>
-          <p className="text-gray-600 leading-relaxed">All Website content, including but not limited to: Text, Graphics, Logos, Images, Layout, Design, is the property of Smart Print Guide or its licensors and is protected under applicable intellectual property laws. Unauthorized reproduction or distribution is prohibited.</p>
+          <p className="text-gray-600 leading-relaxed">All Website content, including but not limited to: Text, Graphics, Logos, Images, Layout, Design, is the property of Quick Print Assists or its licensors and is protected under applicable intellectual property laws. Unauthorized reproduction or distribution is prohibited.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">11. Disclaimer of Warranties</h2>
@@ -117,11 +117,11 @@ const TermsAndConditions = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">12. Limitation of Liability</h2>
-          <p className="text-gray-600 leading-relaxed">To the maximum extent permitted by law, Smart Print Guide shall not be liable for any: Indirect damages, Incidental damages, Consequential damages, Special damages, Punitive damages, Including but not limited to: Loss of profits, Business interruption, Data loss, Printer malfunction claims. Our total liability shall not exceed the amount paid for the specific product giving rise to the claim.</p>
+          <p className="text-gray-600 leading-relaxed">To the maximum extent permitted by law, Quick Print Assists shall not be liable for any: Indirect damages, Incidental damages, Consequential damages, Special damages, Punitive damages, Including but not limited to: Loss of profits, Business interruption, Data loss, Printer malfunction claims. Our total liability shall not exceed the amount paid for the specific product giving rise to the claim.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">13. Indemnification</h2>
-          <p className="text-gray-600 leading-relaxed">You agree to indemnify and hold harmless Smart Print Guide from claims, liabilities, damages, and expenses arising from: Violation of these Terms, Misuse of products, Unlawful conduct, Infringement of third-party rights.</p>
+          <p className="text-gray-600 leading-relaxed">You agree to indemnify and hold harmless Quick Print Assists from claims, liabilities, damages, and expenses arising from: Violation of these Terms, Misuse of products, Unlawful conduct, Infringement of third-party rights.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">14. Governing Law & Jurisdiction</h2>
@@ -129,7 +129,7 @@ const TermsAndConditions = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">15. Force Majeure</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide shall not be liable for delays or failure to perform due to events beyond our reasonable control, including: Natural disasters, Government actions, Supply chain disruptions, Carrier interruptions, Public emergencies.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists shall not be liable for delays or failure to perform due to events beyond our reasonable control, including: Natural disasters, Government actions, Supply chain disruptions, Carrier interruptions, Public emergencies.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">16. Modifications to Terms</h2>
@@ -139,12 +139,12 @@ const TermsAndConditions = () => (
           <h2 className="text-2xl font-semibold text-blue-700">17. Contact Information</h2>
           <p className="text-gray-600 leading-relaxed">
             For questions regarding these Terms:<br />
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a>
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
           </p>
         </div>
       </div>

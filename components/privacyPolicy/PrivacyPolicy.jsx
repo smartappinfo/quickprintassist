@@ -7,19 +7,19 @@ const PrivacyPolicy = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">PRIVACY POLICY</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Privacy Policy describes how Smart Print Guide (“Company,” “we,” “our,” or “us”) collects, uses, discloses, safeguards, and processes personal information when you access or use: www.smartprintguide.com (“Website”).<br/>By accessing or using this Website, you acknowledge that you have read and understood this Privacy Policy.</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Privacy Policy describes how Quick Print Assists (“Company,” “we,” “our,” or “us”) collects, uses, discloses, safeguards, and processes personal information when you access or use: www.quickprintassists.com (“Website”).<br/>By accessing or using this Website, you acknowledge that you have read and understood this Privacy Policy.</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
           <p className="text-gray-600 leading-relaxed">
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a><br />
-            Smart Print Guide operates as an independent online retail platform serving customers within the United States.
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
+            Quick Print Assists operates as an independent online retail platform serving customers within the United States.
           </p>
         </div>
         <div className="space-y-4">
@@ -47,7 +47,7 @@ const PrivacyPolicy = () => (
           </ul>
           <p className="text-gray-600">We do not intentionally collect sensitive personal information unless voluntarily provided.</p>
           <h3 className="text-xl font-semibold text-gray-800 mt-2">B. Payment Information</h3>
-          <p className="text-gray-600">Payments are processed through secure third-party payment processors. Smart Print Guide does not store full credit card numbers on its servers. Payment processors may collect payment details in accordance with their own privacy policies.</p>
+          <p className="text-gray-600">Payments are processed through secure third-party payment processors. Quick Print Assists does not store full credit card numbers on its servers. Payment processors may collect payment details in accordance with their own privacy policies.</p>
           <h3 className="text-xl font-semibold text-gray-800 mt-2">C. Automatically Collected Information</h3>
           <ul className="list-disc pl-6 text-gray-600">
             <li>IP address</li>
@@ -124,7 +124,7 @@ const PrivacyPolicy = () => (
             <li>Request deletion (subject to legal exceptions)</li>
             <li>Opt out of certain data sharing activities</li>
           </ul>
-          <p className="text-gray-600">To submit a privacy request:<br />📧 support@smartprintguide.com<br />Subject: Privacy Request<br />Identity verification may be required.</p>
+          <p className="text-gray-600">To submit a privacy request:<br />📧 support@quickprintassists.com<br />Subject: Privacy Request<br />Identity verification may be required.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">9. California Privacy Rights (CCPA/CPRA)</h2>
@@ -134,7 +134,7 @@ const PrivacyPolicy = () => (
             <li>Request correction</li>
             <li>Opt out of sale or sharing</li>
           </ul>
-          <p className="text-gray-600">Smart Print Guide does not sell personal information. For more details, please review our “Do Not Sell or Share My Personal Information” page.</p>
+          <p className="text-gray-600">Quick Print Assists does not sell personal information. For more details, please review our “Do Not Sell or Share My Personal Information” page.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">10. Children’s Privacy</h2>
@@ -142,7 +142,7 @@ const PrivacyPolicy = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">11. Third-Party Links</h2>
-          <p className="text-gray-600">Our Website may contain links to third-party websites. Smart Print Guide is not responsible for the privacy practices of external websites. Users should review third-party privacy policies independently.</p>
+          <p className="text-gray-600">Our Website may contain links to third-party websites. Quick Print Assists is not responsible for the privacy practices of external websites. Users should review third-party privacy policies independently.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">12. Live Chat Data</h2>
@@ -160,17 +160,17 @@ const PrivacyPolicy = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">14. Independent Retailer Disclosure</h2>
-          <p className="text-gray-600">Smart Print Guide operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated. All brand names and trademarks remain the property of their respective owners.</p>
+          <p className="text-gray-600">Quick Print Assists operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated. All brand names and trademarks remain the property of their respective owners.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">15. Contact Information</h2>
           <p className="text-gray-600">
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a>
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
           </p>
         </div>
       </div>

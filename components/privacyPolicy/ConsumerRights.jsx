@@ -6,20 +6,20 @@ const ConsumerRights = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">CONSUMER RIGHTS</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Consumer Rights page explains the rights available to customers who purchase products from:<br/><span className='text-blue-700'>www.smartprintguide.com</span> (“Website”)</p>
-        <p className="mt-2 text-gray-600 leading-relaxed">The Website is operated by Smart Print Guide (“Company,” “we,” “our,” or “us”).<br/>We are committed to operating in accordance with applicable U.S. consumer protection laws and maintaining transparent retail practices.</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Consumer Rights page explains the rights available to customers who purchase products from:<br/><span className='text-blue-700'>www.quickprintassists.com</span> (“Website”)</p>
+        <p className="mt-2 text-gray-600 leading-relaxed">The Website is operated by Quick Print Assists (“Company,” “we,” “our,” or “us”).<br/>We are committed to operating in accordance with applicable U.S. consumer protection laws and maintaining transparent retail practices.</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
           <p className="text-gray-600 leading-relaxed">
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a><br />
-            Smart Print Guide operates exclusively as an independent online retail platform serving customers within the United States.
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
+            Quick Print Assists operates exclusively as an independent online retail platform serving customers within the United States.
           </p>
         </div>
         <div className="space-y-4">
@@ -35,7 +35,7 @@ const ConsumerRights = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">3. Right to Secure Transactions</h2>
-          <p className="text-gray-600 leading-relaxed">Customers are entitled to secure payment processing.<br/>Smart Print Guide uses encrypted checkout systems and third-party payment processors.<br/>We do not store full credit card numbers on our servers.</p>
+          <p className="text-gray-600 leading-relaxed">Customers are entitled to secure payment processing.<br/>Quick Print Assists uses encrypted checkout systems and third-party payment processors.<br/>We do not store full credit card numbers on our servers.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">4. Right to Order Confirmation</h2>
@@ -68,11 +68,11 @@ const ConsumerRights = () => (
             <li>Request correction of inaccurate data</li>
             <li>Opt out of sale or sharing of personal information</li>
           </ul>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide does not sell personal information.<br/>To submit a privacy request:<br/>Email: <a href='mailto:support@smartprintguide.com' className='text-blue-700 underline'>support@smartprintguide.com</a><br/>Subject: California Privacy Request<br/>Identity verification may be required.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists does not sell personal information.<br/>To submit a privacy request:<br/>Email: <a href='mailto:support@quickprintassists.com' className='text-blue-700 underline'>support@quickprintassists.com</a><br/>Subject: California Privacy Request<br/>Identity verification may be required.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">9. Right to Non-Discrimination</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide does not discriminate against customers who exercise their privacy or consumer rights.<br/>You will not receive different pricing, service levels, or product availability solely because you exercised lawful consumer rights.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists does not discriminate against customers who exercise their privacy or consumer rights.<br/>You will not receive different pricing, service levels, or product availability solely because you exercised lawful consumer rights.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">10. Right to Accessible Services</h2>
@@ -80,7 +80,7 @@ const ConsumerRights = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">11. Warranty & Product Rights</h2>
-          <p className="text-gray-600 leading-relaxed">Some products may be covered by manufacturer warranties.<br/>Warranty terms are determined by the manufacturer.<br/>Smart Print Guide does not independently extend warranties beyond those provided by the manufacturer unless explicitly stated.</p>
+          <p className="text-gray-600 leading-relaxed">Some products may be covered by manufacturer warranties.<br/>Warranty terms are determined by the manufacturer.<br/>Quick Print Assists does not independently extend warranties beyond those provided by the manufacturer unless explicitly stated.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">12. Dispute Resolution</h2>
@@ -92,18 +92,18 @@ const ConsumerRights = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">14. Independent Retailer Disclosure</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated.<br/>All brand names and trademarks remain the property of their respective owners.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated.<br/>All brand names and trademarks remain the property of their respective owners.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">15. Contact Information</h2>
           <p className="text-gray-600 leading-relaxed">
             For consumer rights inquiries:<br />
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a>
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
           </p>
         </div>
       </div>

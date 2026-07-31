@@ -7,19 +7,19 @@ const CookiePolicy = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">COOKIE POLICY</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Cookie Policy explains how Smart Print Guide (“Company,” “we,” “our,” or “us”) uses cookies and similar tracking technologies when you visit:<br/><span className='text-blue-700'>www.smartprintguide.com</span> (“Website”).<br/>This Policy should be read together with our Privacy Policy.</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Cookie Policy explains how Quick Print Assists (“Company,” “we,” “our,” or “us”) uses cookies and similar tracking technologies when you visit:<br/><span className='text-blue-700'>www.quickprintassists.com</span> (“Website”).<br/>This Policy should be read together with our Privacy Policy.</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
           <p className="text-gray-600 leading-relaxed">
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a><br />
-            Smart Print Guide operates exclusively as an independent online retail platform.
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
+            Quick Print Assists operates exclusively as an independent online retail platform.
           </p>
         </div>
         <div className="space-y-4">
@@ -68,7 +68,7 @@ const CookiePolicy = () => (
             <li>Understand visitor behavior after clicking advertisements</li>
             <li>Improve marketing relevance</li>
           </ul>
-          <p className="text-gray-600 leading-relaxed">These cookies may be set by third-party advertising platforms.<br/>Smart Print Guide does not sell personal information through cookies.</p>
+          <p className="text-gray-600 leading-relaxed">These cookies may be set by third-party advertising platforms.<br/>Quick Print Assists does not sell personal information through cookies.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">4. Third-Party Cookies</h2>
@@ -79,7 +79,7 @@ const CookiePolicy = () => (
             <li>Analytics providers</li>
             <li>Advertising platforms</li>
           </ul>
-          <p className="text-gray-600 leading-relaxed">These third parties may collect data in accordance with their own privacy policies.<br/>Smart Print Guide does not control third-party cookie practices.</p>
+          <p className="text-gray-600 leading-relaxed">These third parties may collect data in accordance with their own privacy policies.<br/>Quick Print Assists does not control third-party cookie practices.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">5. How You Can Manage Cookies</h2>
@@ -122,7 +122,7 @@ const CookiePolicy = () => (
             <li>Request deletion of personal information</li>
             <li>Opt out of sale or sharing of personal information</li>
           </ul>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide does not sell personal information.<br/>For additional rights information, please review our Privacy Policy and “Do Not Sell or Share My Personal Information” page.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists does not sell personal information.<br/>For additional rights information, please review our Privacy Policy and “Do Not Sell or Share My Personal Information” page.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">10. Security & Safeguards</h2>
@@ -140,18 +140,18 @@ const CookiePolicy = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">12. Independent Retailer Disclosure</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated.<br/>Brand names and trademarks remain the property of their respective owners.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated.<br/>Brand names and trademarks remain the property of their respective owners.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">13. Contact Information</h2>
           <p className="text-gray-600 leading-relaxed">
             For questions regarding this Cookie Policy:<br />
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a>
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
           </p>
         </div>
       </div>

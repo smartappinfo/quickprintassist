@@ -3,14 +3,14 @@ import Providers from '@/components/Providers';
 import AppShell from '@/components/AppShell';
 
 export const metadata = {
-  metadataBase: new URL('https://smartprintguide.com'),
+  metadataBase: new URL('https://quickprintassists.com'),
   title: {
-    default: 'SmartPrintGuide - Printers, Ink, Toner, and Office Supplies',
-    template: '%s | SmartPrintGuide',
+    default: 'Quick Print Assists - Printers, Ink, Toner, and Office Supplies',
+    template: '%s | Quick Print Assists',
   },
-  description: 'SmartPrintGuide is your source for printers, ink, toner, and office supplies. Shop home and office printers with fast shipping, expert support, and product guides.',
+  description: 'Quick Print Assists is your source for printers, ink, toner, and office supplies. Shop home and office printers with fast shipping, expert support, and product guides.',
   keywords: [
-    'smartprintguide',
+    'quickprintassists',
     'printers',
     'ink cartridges',
     'toner cartridges',
@@ -23,9 +23,9 @@ export const metadata = {
     'laser printers',
     'inkjet printers',
   ],
-  authors: [{ name: 'SmartPrintGuide' }],
-  creator: 'SmartPrintGuide',
-  publisher: 'SmartPrintGuide',
+  authors: [{ name: 'Quick Print Assists' }],
+  creator: 'Quick Print Assists',
+  publisher: 'Quick Print Assists',
   robots: {
     index: true,
     follow: true,
@@ -46,25 +46,25 @@ export const metadata = {
   },
   openGraph: {
     type: 'website',
-    title: 'SmartPrintGuide - Printers, Ink, Toner, and Office Supplies',
-    description: 'SmartPrintGuide helps you find the best printers, ink, toner, and office printing guides with fast shipping and expert support.',
-    url: 'https://smartprintguide.com/',
-    siteName: 'SmartPrintGuide',
+    title: 'Quick Print Assists - Printers, Ink, Toner, and Office Supplies',
+    description: 'Quick Print Assists helps you find the best printers, ink, toner, and office printing guides with fast shipping and expert support.',
+    url: 'https://quickprintassists.com/',
+    siteName: 'Quick Print Assists',
     images: [
       {
-        url: 'https://smartprintguide.com/og-image.jpg',
+        url: 'https://quickprintassists.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'SmartPrintGuide | Printers, Ink, Toner, and Office Supplies',
+        alt: 'Quick Print Assists | Printers, Ink, Toner, and Office Supplies',
       },
     ],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SmartPrintGuide - Printers, Ink, Toner, and Office Supplies',
-    description: 'Discover printing guides, printer deals, ink, toner, and office printer solutions at SmartPrintGuide.',
-    images: ['https://smartprintguide.com/twitter-image.jpg'],
+    title: 'Quick Print Assists - Printers, Ink, Toner, and Office Supplies',
+    description: 'Discover printing guides, printer deals, ink, toner, and office printer solutions at Quick Print Assists.',
+    images: ['https://quickprintassists.com/twitter-image.jpg'],
   },
   icons: {
     icon: '/favicon.png',
@@ -79,8 +79,8 @@ export const metadata = {
     'apple-mobile-web-app-capable': 'yes',
     'apple-mobile-web-app-status-bar-style': 'black-translucent',
     'mobile-web-app-capable': 'yes',
-    'application-name': 'SmartPrintGuide',
-    'apple-mobile-web-app-title': 'SmartPrintGuide',
+    'application-name': 'quickprintassists',
+    'apple-mobile-web-app-title': 'Quick Print Assists',
     'format-detection': 'telephone=no',
   },
 };

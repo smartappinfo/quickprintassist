@@ -1,5 +1,5 @@
 {
-  "name": "smartprintguide",
+  "name": "quickprintassists",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,7 +9,6 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@easypost/api": "^8.8.0",
     "@heroicons/react": "^2.2.0",
     "axios": "^1.16.1",
     "bcryptjs": "^3.0.3",

@@ -7,8 +7,8 @@ const AccessibilityStatement = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">ACCESSIBILITY STATEMENT</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Smart Print Guide is committed to ensuring digital accessibility for all users, including individuals with disabilities.<br/>This Accessibility Statement applies to:<br/><span className='text-blue-700'>www.smartprintguide.com</span> (“Website”)</p>
-        <p className="mt-2 text-gray-600 leading-relaxed">The Website is operated by Smart Print Guide (“Company,” “we,” “our,” or “us”).</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Quick Print Assists is committed to ensuring digital accessibility for all users, including individuals with disabilities.<br/>This Accessibility Statement applies to:<br/><span className='text-blue-700'>www.quickprintassists.com</span> ("Website")</p>
+        <p className="mt-2 text-gray-600 leading-relaxed">The Website is operated by Quick Print Assists ("Company," "we," "our," or "us").</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
@@ -34,7 +34,7 @@ const AccessibilityStatement = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">3. Ongoing Improvements</h2>
-          <p className="text-gray-600 leading-relaxed">Digital accessibility is an evolving process.<br/>Smart Print Guide periodically reviews its Website to:</p>
+          <p className="text-gray-600 leading-relaxed">Digital accessibility is an evolving process.<br/>Quick Print Assists periodically reviews its Website to:</p>
           <ul className="list-disc pl-6 text-gray-600">
             <li>Identify potential accessibility barriers</li>
             <li>Improve usability for assistive technologies</li>
@@ -65,7 +65,7 @@ const AccessibilityStatement = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">6. Live Chat & Email Support</h2>
-          <p className="text-gray-600 leading-relaxed">Customers may contact us through:<br/>📧 support@smartprintguide.com<br/>💬 Live Chat available on our Website<br/>We aim to respond within one business day.</p>
+          <p className="text-gray-600 leading-relaxed">Customers may contact us through:<br/>📧 support@quickprintassists.com<br/>💬 Live Chat available on our Website<br/>We aim to respond within one business day.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">7. Limitations</h2>
@@ -77,17 +77,17 @@ const AccessibilityStatement = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">9. Independent Retailer Disclosure</h2>
-          <p className="text-gray-600 leading-relaxed">Smart Print Guide operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated.<br/>All brand names and trademarks remain the property of their respective owners.</p>
+          <p className="text-gray-600 leading-relaxed">Quick Print Assists operates as an independent online retailer and is not affiliated with printer manufacturers unless explicitly stated.<br/>All brand names and trademarks remain the property of their respective owners.</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">10. Contact Information</h2>
           <p className="text-gray-600 leading-relaxed">
-            Smart Print Guide<br />
-            7181 Beacon Dr 15<br />
-            Reno, NV 89506<br />
+            Quick Print Assists<br />
+            20503 Kohle Springs Ln<br />
+            Cypress, TX 77433<br />
             United States<br />
-            Email: <a href="mailto:support@smartprintguide.com" className="text-blue-700 underline">support@smartprintguide.com</a><br />
-            Website: <a href="https://www.smartprintguide.com" className="text-blue-700 underline">www.smartprintguide.com</a>
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
           </p>
         </div>
       </div>

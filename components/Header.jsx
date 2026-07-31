@@ -107,8 +107,8 @@ const Header = () => {
             {/* LOGO */}
             <Link href="/" aria-label="Home">
               <img
-                src="/spglogo.png"
-                alt="SmartPrintGuide Logo"
+                src="/quickprintassistslogo.png"
+                alt="Quick Print Assists Logo"
                 width="200"
                 height="74"
                 className="h-16 w-auto sm:h-20 md:h-24 object-contain drop-shadow-md transition-transform duration-300 hover:scale-105"

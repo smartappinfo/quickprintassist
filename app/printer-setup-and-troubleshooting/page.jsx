@@ -24,7 +24,7 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: 'https://www.smartprinthelp.com/printer-setup-and-troubleshooting',
+    canonical: 'https://www.quickprintassists.com/printer-setup-and-troubleshooting',
   },
 };
 
