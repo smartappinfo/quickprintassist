@@ -11,8 +11,8 @@ function AllInOne() {
 
 
             <CategoryHero
-                desktopImage="/all_in_one.webp"
-                mobileImage="/all_in_one_mobile.webp"
+                desktopImage="/common-banner-image.webp"
+                mobileImage="/common-banner-image.webp"
                 altText="All in one printers - Quick Print Assists"
             />
             <ProductRouteHeading

@@ -9,8 +9,8 @@ function InkjetPrinters() {
     return (
         <>
             <CategoryHero
-                desktopImage="/inkjetBanner.webp"
-                mobileImage="/inkjetBannerMobile.webp"
+                desktopImage="/common-banner-image.webp"
+                mobileImage="/common-banner-image.webp"
                 altText="Best Inkjet Printers for Photos and Colors - Quick Print Assists"
             />
             <ProductRouteHeading

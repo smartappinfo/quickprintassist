@@ -17,8 +17,8 @@ function HomePrinterSection() {
   return (
     <>
       <CategoryHero
-        desktopImage="/inkjetBanner.webp"
-        mobileImage="/inkjetBannerMobile.webp"
+        desktopImage="/common-banner-image.webp"
+        mobileImage="/common-banner-image.webp"
         altText="Best Home Printers for Photos and Documents - Quick Print Assists"
       />
       <ProductRouteHeading

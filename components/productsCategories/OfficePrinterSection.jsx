@@ -17,8 +17,8 @@ function OfficePrinterSection() {
   return (
     <>
       <CategoryHero
-        desktopImage="/officeBanner.webp"
-        mobileImage="/officeBannerMobile.webp"
+        desktopImage="/common-banner-image.webp"
+        mobileImage="/common-banner-image.webp"
         altText="Best Office Printers for Business - Quick Print Assists"
       />
       <ProductRouteHeading

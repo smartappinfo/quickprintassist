@@ -9,8 +9,8 @@ function LaserPrinters() {
     return (
         <>
             <CategoryHero
-                desktopImage="/laserBanner.webp"
-                mobileImage="/laserBannerMobile.webp"
+                desktopImage="/common-banner-image.webp"
+                mobileImage="/common-banner-image.webp"
                 altText="High-Speed Laser Printers for Office and Business - Quick Print Assists"
             />
             <ProductRouteHeading

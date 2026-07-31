@@ -9,8 +9,8 @@ function InkToner() {
     return (
         <>
             <CategoryHero
-                desktopImage="/inkTonerBanner.webp"
-                mobileImage="/inkTonerBannerMobile.webp"
+                desktopImage="/common-banner-image.webp"
+                mobileImage="/common-banner-image.webp"
                 altText="Quality Ink and Toner Cartridges - Quick Print Assists"
             />
             <ProductRouteHeading
