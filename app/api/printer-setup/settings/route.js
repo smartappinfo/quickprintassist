@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { connectDB } from '@/lib/mongodb';
+import connectDB from '@/lib/db';
 import Setting from '@/models/Setting';
 import jwt from 'jsonwebtoken';
 
@@ -24,20 +24,12 @@ export async function GET() {
     const settings = await Setting.findById('global').lean();
     if (settings) {
       return NextResponse.json({
-        showHeader: settings.showHeader,
-        showLogo: settings.showLogo,
-        allowModelSearch: settings.allowModelSearch,
-        showCompleteSetupPage: settings.showCompleteSetupPage,
-        showInstallationErrorPage: settings.showInstallationErrorPage,
+       
         allowStartNow: settings.allowStartNow
       });
     } else {
       return NextResponse.json({
-        showHeader: true,
-        showLogo: true,
-        allowModelSearch: true,
-        showCompleteSetupPage: true,
-        showInstallationErrorPage: true,
+       
         allowStartNow: true
       });
     }
@@ -55,20 +47,12 @@ export async function POST(request) {
     await connectDB();
     const body = await request.json();
     const {
-      showHeader,
-      showLogo,
-      allowModelSearch,
-      showCompleteSetupPage,
-      showInstallationErrorPage,
+     
       allowStartNow
     } = body;
 
     const settingsData = {
-      showHeader: typeof showHeader === 'boolean' ? showHeader : true,
-      showLogo: typeof showLogo === 'boolean' ? showLogo : true,
-      allowModelSearch: typeof allowModelSearch === 'boolean' ? allowModelSearch : true,
-      showCompleteSetupPage: typeof showCompleteSetupPage === 'boolean' ? showCompleteSetupPage : true,
-      showInstallationErrorPage: typeof showInstallationErrorPage === 'boolean' ? showInstallationErrorPage : true,
+     
       allowStartNow: typeof allowStartNow === 'boolean' ? allowStartNow : true
     };
 
