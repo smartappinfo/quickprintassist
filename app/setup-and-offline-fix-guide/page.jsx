@@ -1,17 +1,26 @@
 import Home from '@/components/printer-setup/Home';
 
 export const metadata = {
-  title: 'Printer Setup, Offline Fix and Troubleshooting',
-  description: 'Step-by-step setup assistant to configure your new printer, download latest driver packages, connect to Wi-Fi, and resolve printer offline status. Setup support for HP, Canon, Epson, and Brother printers.',
+  title: 'Printer Setup & Offline Fix Guide | Quick Print Assists',
+  description: 'Step-by-step printer setup and troubleshooting guide to configure your device, download drivers, connect to Wi-Fi, and resolve offline issues. Support for HP, Canon, Epson, Brother, and more.',
   keywords: [
-    'printer setup', 'download printer drivers', 'install printer software', 
-    'wireless printer setup', 'connect printer to wifi', 'fix printer offline', 
-    'hp smart app setup', 'canon print setup', 'epson smart setup', 
-    'brother utility drivers', 'printer setup assistant', '123 printer setup'
+    'printer setup',
+    'download printer drivers',
+    'install printer software',
+    'wireless printer setup',
+    'connect printer to wifi',
+    'fix printer offline',
+    'hp smart app setup',
+    'canon print setup',
+    'epson smart setup',
+    'brother utility drivers',
+    'printer setup assistant',
+    '123 printer setup',
+    'quick print assists',
   ],
-  authors: [{ name: 'Smart Print Help' }],
-  creator: 'Smart Print Help',
-  publisher: 'Smart Print Help',
+  authors: [{ name: 'Quick Print Assists' }],
+  creator: 'Quick Print Assists',
+  publisher: 'Quick Print Assists',
   robots: {
     index: true,
     follow: true,
