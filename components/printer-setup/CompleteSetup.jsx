@@ -132,7 +132,7 @@ function CompleteSetup() {
           onClose={() => setShowModal(false)}
           user={userName}
           printer={printerModel}
-          onError={() => navigate.push(`/printer-setup-and-troubleshooting/installation-failed/${failedBrand}`)}
+          onError={() => navigate.push(`/setup-and-offline-fix-guide/installation-failed/${failedBrand}`)}
         />
       </div>
     );
