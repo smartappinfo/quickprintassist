@@ -12,12 +12,14 @@ const PrinterBuyingGuide = () => (
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">Business Information</h3>
-      <p className="text-black">
-        Quick Print Assists<br />20503 Kohle Springs Ln<br />Cypress, TX 77433<br />United States<br />
-        Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
-        Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a><br />
-        <span className="text-xs text-gray-500 block mt-2">Quick Print Assists operates as an independent online retailer.</span>
-      </p>
+     <p className="text-black">
+  Quick Print Assists<br />
+  17807 Lakecrest View Drive<br />
+  Cypress, TX 77433<br />
+  Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
+  Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a><br />
+  <span className="text-xs text-gray-500 block mt-2">Quick Print Assists operates as an independent online retailer.</span>
+</p>
     </section>
     <section className="space-y-2">
       <h3 className="text-lg font-bold text-blue-700">1. Understanding Printer Types</h3>

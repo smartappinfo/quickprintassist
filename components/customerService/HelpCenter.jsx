@@ -116,15 +116,14 @@ export default function HelpCenter() {
       </p>
       <div className="bg-white rounded-xl shadow-lg p-6 mb-8">
         <h2 className="text-xl font-bold text-blue-800 mb-2">Business Information</h2>
-        <p className="text-black">
-          Quick Print Assists<br />
-          20503 Kohle Springs Ln<br />
-          Cypress, TX 77433<br />
-          United States<br />
-          Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
-          Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a><br />
-          <span className="text-xs text-gray-500">Quick Print Assists operates exclusively as an online retail platform.</span>
-        </p>
+       <p className="text-black">
+  Quick Print Assists<br />
+  17807 Lakecrest View Drive<br />
+  Cypress, TX 77433<br />
+  Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
+  Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a><br />
+  <span className="text-xs text-gray-500">Quick Print Assists operates exclusively as an online retail platform.</span>
+</p>
       </div>
       {faqs.map((section, idx) => (
         <div key={section.category} className="mb-8">

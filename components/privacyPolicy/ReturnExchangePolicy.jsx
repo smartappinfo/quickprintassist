@@ -8,20 +8,19 @@ const ReturnExchangePolicy = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">RETURN & REFUND POLICY</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Return & Refund Policy describes the terms under which Quick Print Assists (“Company,” “we,” “our,” or “us”) accepts returns and processes refunds for purchases made through: www.quickprintassists.com (“Website”).<br/>By placing an order on our Website, you agree to the conditions outlined in this Policy.</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Return & Refund Policy describes the terms under which Quick Print Assists (“Company,” “we,” “our,” or “us”) accepts returns and processes refunds for purchases made through: www.quickprintassists.com (“Website”).<br />By placing an order on our Website, you agree to the conditions outlined in this Policy.</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
-          <p className="text-gray-600 leading-relaxed">
-            Quick Print Assists<br />
-            20503 Kohle Springs Ln<br />
-            Cypress, TX 77433<br />
-            United States<br />
-            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
-            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
-            Quick Print Assists operates exclusively as an independent online retail platform.
-          </p>
+<p className="text-gray-600 leading-relaxed">
+  Quick Print Assists<br />
+  17807 Lakecrest View Drive<br />
+  Cypress, TX 77433<br />
+  Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+  Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
+  Quick Print Assists operates exclusively as an independent online retail platform.
+</p>
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">2. 30-Day Return Eligibility Window</h2>
@@ -154,9 +153,8 @@ const ReturnExchangePolicy = () => (
   For return-related inquiries:<br />
   Quick Print Assists<br />
   Returns Department<br />
-  20503 Kohle Springs Ln<br />
+  17807 Lakecrest View Drive<br />
   Cypress, TX 77433<br />
-  United States<br />
   Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
   Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
 </p>

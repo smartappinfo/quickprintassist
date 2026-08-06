@@ -7,16 +7,15 @@ const TermsAndConditions = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">TERMS & CONDITIONS</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">These Terms & Conditions (“Terms”) govern your access to and use of the website located at: www.quickprintassists.com (“Website”). The Website is operated by Quick Print Assists (“Company,” “we,” “our,” or “us”).<br/>By accessing or using this Website, placing an order, or interacting with our services, you agree to be legally bound by these Terms. If you do not agree, you must discontinue use immediately.</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">These Terms & Conditions (“Terms”) govern your access to and use of the website located at: www.quickprintassists.com (“Website”). The Website is operated by Quick Print Assists (“Company,” “we,” “our,” or “us”).<br />By accessing or using this Website, placing an order, or interacting with our services, you agree to be legally bound by these Terms. If you do not agree, you must discontinue use immediately.</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
           <p className="text-gray-600 leading-relaxed">
             Quick Print Assists<br />
-            20503 Kohle Springs Ln<br />
+            17807 Lakecrest View Drive<br />
             Cypress, TX 77433<br />
-            United States<br />
             Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
             Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
             Quick Print Assists operates exclusively as an independent online retail platform.
@@ -140,9 +139,8 @@ const TermsAndConditions = () => (
           <p className="text-gray-600 leading-relaxed">
             For questions regarding these Terms:<br />
             Quick Print Assists<br />
-            20503 Kohle Springs Ln<br />
+            17807 Lakecrest View Drive<br />
             Cypress, TX 77433<br />
-            United States<br />
             Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
             Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
           </p>

@@ -60,10 +60,10 @@ const AboutContent = () => (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <>
             <ul className="list-disc list-inside text-black mb-2 pl-4">
-              <li><span className="font-bold text-blue-500">Inkjet Printers</span><br/>Suitable for color-intensive tasks, personal printing, and moderate-volume use.</li>
-              <li><span className="font-bold text-blue-500">Laser Printers</span><br/>Designed for document-heavy environments and higher monthly output requirements.</li>
-              <li><span className="font-bold text-blue-500">Multifunction Devices</span><br/>Integrated systems offering printing, scanning, copying, and fax capabilities for home offices and business settings.</li>
-              <li><span className="font-bold text-blue-500">Printing Supplies & Accessories</span><br/>Compatible consumables, connectivity accessories, and operational components designed to support supported devices.</li>
+              <li><span className="font-bold text-blue-500">Inkjet Printers</span><br />Suitable for color-intensive tasks, personal printing, and moderate-volume use.</li>
+              <li><span className="font-bold text-blue-500">Laser Printers</span><br />Designed for document-heavy environments and higher monthly output requirements.</li>
+              <li><span className="font-bold text-blue-500">Multifunction Devices</span><br />Integrated systems offering printing, scanning, copying, and fax capabilities for home offices and business settings.</li>
+              <li><span className="font-bold text-blue-500">Printing Supplies & Accessories</span><br />Compatible consumables, connectivity accessories, and operational components designed to support supported devices.</li>
             </ul>
             <div className="flex justify-center">
               <img
@@ -83,9 +83,9 @@ const AboutContent = () => (
       <section className="bg-blue-50 rounded-xl shadow p-8">
         <h2 className="text-2xl font-bold text-blue-500 mb-3">Who We Serve</h2>
         <ul className="list-disc list-inside text-black mb-2 pl-4">
-          <li><span className="font-bold text-blue-500">Individual & Household Users</span><br/>Customers seeking dependable and cost-conscious printing solutions for everyday needs.</li>
-          <li><span className="font-bold text-blue-500">Remote Professionals</span><br/>Users operating from home offices who require wireless connectivity, compact design, and multifunction capability.</li>
-          <li><span className="font-bold text-blue-500">Small & Growing Businesses</span><br/>Organizations seeking efficient, cost-per-page optimized solutions with higher output capacity.</li>
+          <li><span className="font-bold text-blue-500">Individual & Household Users</span><br />Customers seeking dependable and cost-conscious printing solutions for everyday needs.</li>
+          <li><span className="font-bold text-blue-500">Remote Professionals</span><br />Users operating from home offices who require wireless connectivity, compact design, and multifunction capability.</li>
+          <li><span className="font-bold text-blue-500">Small & Growing Businesses</span><br />Organizations seeking efficient, cost-per-page optimized solutions with higher output capacity.</li>
         </ul>
         <p className="text-black">
           We strive to support customers at varying levels of technical familiarity by presenting product information in a structured and accessible format.
@@ -111,9 +111,9 @@ const AboutContent = () => (
       <section className="bg-blue-50 rounded-xl shadow p-8">
         <h2 className="text-2xl font-bold text-blue-500 mb-3">Independent Retailer Disclosure</h2>
         <p className="text-black mb-2">
-          Quick Print Assists operates as an independent online retailer.<br/>
-          We are not affiliated with, endorsed by, sponsored by, or authorized by any printer manufacturer unless explicitly stated.<br/>
-          All brand names, logos, product names, and trademarks displayed on this Website remain the property of their respective owners and are used solely for identification and compatibility purposes.<br/>
+          Quick Print Assists operates as an independent online retailer.<br />
+          We are not affiliated with, endorsed by, sponsored by, or authorized by any printer manufacturer unless explicitly stated.<br />
+          All brand names, logos, product names, and trademarks displayed on this Website remain the property of their respective owners and are used solely for identification and compatibility purposes.<br />
           The use of brand references does not imply manufacturer partnership or official authorization.
         </p>
       </section>
@@ -149,8 +149,8 @@ const AboutContent = () => (
           <li className="font-bold text-blue-500">General policy questions</li>
         </ul>
         <p className="text-black">
-          To contact us:<br/>
-          <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br/>
+          To contact us:<br />
+          <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
           We aim to respond within one business day.
         </p>
       </section>
@@ -174,11 +174,10 @@ const AboutContent = () => (
       <section className="bg-blue-50 rounded-xl shadow p-8">
         <h2 className="text-2xl font-bold text-blue-500 mb-3">Contact Information</h2>
         <p className="text-black">
-          <span className="font-bold text-blue-500">Quick Print Assists</span><br/>
-          20503 Kohle Springs Ln<br/>
-          Cypress, TX 77433<br/>
-          United States<br/>
-          Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br/>
+          <span className="font-bold text-blue-500">Quick Print Assists</span><br />
+          17807 Lakecrest View Drive<br />
+          Cypress, TX 77433<br />
+          Email: <a href="mailto:support@quickprintassists.com" className="text-blue-600 underline">support@quickprintassists.com</a><br />
           Website: <a href="https://www.quickprintassists.com" className="text-blue-600 underline">www.quickprintassists.com</a>
         </p>
       </section>

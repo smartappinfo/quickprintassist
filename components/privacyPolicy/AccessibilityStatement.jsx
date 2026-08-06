@@ -82,13 +82,12 @@ const AccessibilityStatement = () => (
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">10. Contact Information</h2>
           <p className="text-gray-600 leading-relaxed">
-            Quick Print Assists<br />
-            20503 Kohle Springs Ln<br />
-            Cypress, TX 77433<br />
-            United States<br />
-            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
-            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
-          </p>
+  Quick Print Assists<br />
+  17807 Lakecrest View Drive<br />
+  Cypress, TX 77433<br />
+  Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+  Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
+</p>
         </div>
       </div>
     </div>

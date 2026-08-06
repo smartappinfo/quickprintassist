@@ -7,16 +7,15 @@ const ShippingPolicy = () => (
       <div className="text-center mb-12">
         <h1 className="text-3xl sm:text-4xl font-bold text-blue-800">SHIPPING POLICY</h1>
         <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">Effective Date: February 18, 2026</p>
-        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Shipping Policy explains how Quick Print Assists (“Company,” “we,” “our,” or “us”) processes, ships, and delivers orders placed through: www.quickprintassists.com (“Website”).<br/>By placing an order, you agree to the terms described in this Policy.</p>
+        <p className="mt-4 text-gray-600 text-base sm:text-lg leading-relaxed">This Shipping Policy explains how Quick Print Assists (“Company,” “we,” “our,” or “us”) processes, ships, and delivers orders placed through: www.quickprintassists.com (“Website”).<br />By placing an order, you agree to the terms described in this Policy.</p>
       </div>
       <div className="space-y-10">
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">1. Company Information</h2>
           <p className="text-gray-60 leading-relaxed">
             Quick Print Assists<br />
-            20503 Kohle Springs Ln<br />
+            17807 Lakecrest View Drive<br />
             Cypress, TX 77433<br />
-            United States<br />
             Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
             Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a><br />
             Quick Print Assists operates exclusively as an online retail platform.
@@ -211,16 +210,15 @@ const ShippingPolicy = () => (
         </div>
         <div className="space-y-4">
           <h2 className="text-2xl font-semibold text-blue-700">18. Contact Information</h2>
-         <p className="text-gray-600 leading-relaxed">
-  For return-related inquiries:<br />
-  Quick Print Assists<br />
-  Returns Department<br />
-  20503 Kohle Springs Ln<br />
-  Cypress, TX 77433<br />
-  United States<br />
-  Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
-  Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
-</p>
+          <p className="text-gray-600 leading-relaxed">
+            For return-related inquiries:<br />
+            Quick Print Assists<br />
+            Returns Department<br />
+            17807 Lakecrest View Drive<br />
+            Cypress, TX 77433<br />
+            Email: <a href="mailto:support@quickprintassists.com" className="text-blue-700 underline">support@quickprintassists.com</a><br />
+            Website: <a href="https://www.quickprintassists.com" className="text-blue-700 underline">www.quickprintassists.com</a>
+          </p>
         </div>
       </div>
     </div>

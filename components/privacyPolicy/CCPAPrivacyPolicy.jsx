@@ -188,13 +188,13 @@ const CCPAPrivacyPolicy = () => {
           {/* 12. Contact Us Regarding Your Privacy Rights */}
           <div className="space-y-4">
             <h2 className="text-2xl font-semibold text-gray-900">12. Contact Us Regarding Your Privacy Rights</h2>
-            <p className="text-gray-600 leading-relaxed">
-              Quick Print Assists<br />
-              20503 Kohle Springs Ln<br />
-              Cypress, TX 77433, United States<br />
-              Email: <a href="mailto:support@quickprintassists.com" className="text-indigo-600 underline">support@quickprintassists.com</a><br />
-              Website: <a href="https://www.quickprintassists.com" target="_blank" rel="noopener noreferrer" className="text-indigo-600 underline">www.quickprintassists.com</a>
-            </p>
+           <p className="text-gray-600 leading-relaxed">
+  Quick Print Assists<br />
+  17807 Lakecrest View Drive<br />
+  Cypress, TX 77433<br />
+  Email: <a href="mailto:support@quickprintassists.com" className="text-indigo-600 underline">support@quickprintassists.com</a><br />
+  Website: <a href="https://www.quickprintassists.com" target="_blank" rel="noopener noreferrer" className="text-indigo-600 underline">www.quickprintassists.com</a>
+</p>
           </div>
 
         </div>

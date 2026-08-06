@@ -12,9 +12,9 @@ const Footer = () => {
 
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8 lg:gap-10 relative z-10">
 
-       
+
         {/* Quick Links */}
-            <div className="bg-white/10 backdrop-blur-lg p-6 rounded-2xl shadow-2xl hover:scale-105 transition duration-500">
+        <div className="bg-white/10 backdrop-blur-lg p-6 rounded-2xl shadow-2xl hover:scale-105 transition duration-500">
           <h3 className="font-semibold text-lg mb-4 border-b border-blue-400 pb-2">
             Account
           </h3>
@@ -28,7 +28,7 @@ const Footer = () => {
 
 
         {/* Quick Links */}
-            <div className="bg-white/10 backdrop-blur-lg p-6 rounded-2xl shadow-2xl hover:scale-105 transition duration-500">
+        <div className="bg-white/10 backdrop-blur-lg p-6 rounded-2xl shadow-2xl hover:scale-105 transition duration-500">
           <h3 className="font-semibold text-lg mb-4 border-b border-blue-400 pb-2">
             Quick Links
           </h3>
@@ -80,9 +80,8 @@ const Footer = () => {
               </a>
             </li>
             <li>
-              20503 Kohle Springs Ln <br />
-              Cypress, TX 77433 <br />
-              United States
+              17807 Lakecrest View Drive <br />
+              Cypress, TX 77433
             </li>
             <li>Support: Monday–Friday, 9am–6pm ET</li>
 

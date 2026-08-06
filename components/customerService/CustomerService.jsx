@@ -215,7 +215,11 @@ const CustomerService = () => {
         </div>
         <div className="bg-blue-50 rounded-3xl shadow border border-blue-100 p-8 space-y-4">
           <h2 className="text-lg font-bold text-blue-900 uppercase tracking-tight mb-2">Mailing Address for Correspondence</h2>
-          <p className="text-black">Quick Print Assists<br />20503 Kohle Springs Ln<br />Cypress, TX 77433<br />United States</p>
+          <p className="text-black">
+  Quick Print Assists<br />
+  17807 Lakecrest View Drive<br />
+  Cypress, TX 77433
+</p>
         </div>
         {/* Website */}
         <div className="bg-white/80 rounded-3xl shadow-2xl border border-blue-200 p-8 space-y-4 backdrop-blur-md transition-all hover:scale-[1.02]">
